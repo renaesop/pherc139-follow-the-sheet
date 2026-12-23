@@ -1,0 +1,320 @@
+[
+  {
+    "n": 1,
+    "case": "core",
+    "shape": [
+      73,
+      221
+    ],
+    "published": {
+      "points": 16133,
+      "below75": 6543,
+      "below65": 6025,
+      "below85": 7118,
+      "median": 97.79857635498047,
+      "edgesOverTwo": 0
+    },
+    "ctonly": {
+      "points": 16133,
+      "below75": 58,
+      "below65": 17,
+      "below85": 228,
+      "median": 138.00709533691406,
+      "edgesOverTwo": 0
+    },
+    "face": {
+      "points": 16133,
+      "below75": 3845,
+      "below65": 2851,
+      "below85": 5041,
+      "median": 109.47295379638672,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 16133,
+      "below75": 223,
+      "below65": 103,
+      "below85": 426,
+      "median": 122.96708679199219,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 1,
+    "case": "north",
+    "shape": [
+      24,
+      221
+    ],
+    "published": {
+      "points": 5304,
+      "below75": 2937,
+      "below65": 2762,
+      "below85": 3106,
+      "median": 59.25482177734375,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 5304,
+      "below75": 0,
+      "below65": 0,
+      "below85": 21,
+      "median": 131.2173614501953,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 1,
+    "case": "south",
+    "shape": [
+      24,
+      221
+    ],
+    "published": {
+      "points": 5304,
+      "below75": 3734,
+      "below65": 3645,
+      "below85": 3830,
+      "median": 53.427459716796875,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 5304,
+      "below75": 0,
+      "below65": 0,
+      "below85": 3,
+      "median": 132.49038696289062,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 1,
+    "case": "beyond",
+    "shape": [
+      73,
+      40
+    ],
+    "published": {
+      "points": 2920,
+      "below75": 755,
+      "below65": 545,
+      "below85": 1001,
+      "median": 103.20846557617188,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 2920,
+      "below75": 132,
+      "below65": 89,
+      "below85": 223,
+      "median": 119.55846405029297,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 2,
+    "case": "core",
+    "shape": [
+      73,
+      210
+    ],
+    "published": {
+      "points": 15330,
+      "below75": 9099,
+      "below65": 8521,
+      "below85": 9720,
+      "median": 56.71035385131836,
+      "edgesOverTwo": 0
+    },
+    "ctonly": {
+      "points": 15330,
+      "below75": 415,
+      "below65": 280,
+      "below85": 643,
+      "median": 135.1915740966797,
+      "edgesOverTwo": 317
+    },
+    "face": {
+      "points": 15330,
+      "below75": 2081,
+      "below65": 1578,
+      "below85": 2710,
+      "median": 121.48329162597656,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 15330,
+      "below75": 375,
+      "below65": 217,
+      "below85": 703,
+      "median": 125.04112243652344,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 2,
+    "case": "north",
+    "shape": [
+      24,
+      210
+    ],
+    "published": {
+      "points": 5040,
+      "below75": 2433,
+      "below65": 2317,
+      "below85": 2566,
+      "median": 81.15530395507812,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 5040,
+      "below75": 3,
+      "below65": 0,
+      "below85": 42,
+      "median": 137.61883544921875,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 2,
+    "case": "south",
+    "shape": [
+      24,
+      210
+    ],
+    "published": {
+      "points": 5040,
+      "below75": 3046,
+      "below65": 2876,
+      "below85": 3223,
+      "median": 55.31064224243164,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 5040,
+      "below75": 18,
+      "below65": 5,
+      "below85": 72,
+      "median": 127.58482360839844,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 2,
+    "case": "beyond",
+    "shape": [
+      73,
+      40
+    ],
+    "published": {
+      "points": 2920,
+      "below75": 1239,
+      "below65": 1028,
+      "below85": 1443,
+      "median": 85.7364501953125,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 2920,
+      "below75": 86,
+      "below65": 48,
+      "below85": 145,
+      "median": 117.18226623535156,
+      "edgesOverTwo": 0
+    }
+  },
+  {
+    "n": 3,
+    "case": "core",
+    "shape": [
+      73,
+      203
+    ],
+    "published": {
+      "points": 14819,
+      "below75": 6411,
+      "below65": 5756,
+      "below85": 7228,
+      "median": 87.22254180908203,
+      "edgesOverTwo": 16
+    },
+    "ctonly": {
+      "points": 14819,
+      "below75": 750,
+      "below65": 568,
+      "below85": 1042,
+      "median": 140.74777221679688,
+      "edgesOverTwo": 370
+    },
+    "face": {
+      "points": 14819,
+      "below75": 7941,
+      "below65": 7275,
+      "below85": 8602,
+      "median": 66.95878601074219,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 14819,
+      "below75": 2559,
+      "below65": 2059,
+      "below85": 3123,
+      "median": 115.37852478027344,
+      "edgesOverTwo": 6
+    }
+  },
+  {
+    "n": 3,
+    "case": "north",
+    "shape": [
+      24,
+      203
+    ],
+    "published": {
+      "points": 4872,
+      "below75": 621,
+      "below65": 405,
+      "below85": 989,
+      "median": 108.21669006347656,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 4872,
+      "below75": 85,
+      "below65": 53,
+      "below85": 155,
+      "median": 130.17152404785156,
+      "edgesOverTwo": 27
+    }
+  },
+  {
+    "n": 3,
+    "case": "south",
+    "skip": "invalid projection",
+    "invalid": 265
+  },
+  {
+    "n": 3,
+    "case": "beyond",
+    "shape": [
+      73,
+      40
+    ],
+    "published": {
+      "points": 2920,
+      "below75": 625,
+      "below65": 388,
+      "below85": 873,
+      "median": 110.33053588867188,
+      "edgesOverTwo": 0
+    },
+    "trace": {
+      "points": 2920,
+      "below75": 300,
+      "below65": 271,
+      "below85": 359,
+      "median": 125.29006958007812,
+      "edgesOverTwo": 0
+    }
+  }
+]

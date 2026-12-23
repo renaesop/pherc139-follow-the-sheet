@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHerc. 139 · Following the sheet from A</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1ea;color:#172d2e;font:16px/1.5 system-ui,-apple-system,sans-serif}main{max-width:1080px;margin:auto;padding:22px clamp(14px,4vw,44px) 38px}header,.line,.tabbar,nav,footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px}header,footer{color:#516460;font:12px/1.5 ui-monospace,monospace}header{border-bottom:1px solid #c3c9bc;padding:8px 0 16px;letter-spacing:.06em}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.09}h1{font-size:clamp(33px,5vw,54px);margin:24px 0 12px;letter-spacing:-.028em}h2{font-size:26px;margin:22px 0 9px}p{margin:6px 0 16px;max-width:85ch}.tabbar{margin:22px 0 10px}nav{gap:6px}button{appearance:none;cursor:pointer;border:1px solid #b2bfb5;background:transparent;border-radius:5px;padding:8px 14px;font:inherit;color:inherit}button[aria-pressed=true]{color:#fff;background:#174f4b;border-color:#174f4b}#badge{font-size:13px;background:#d9e8de;border-radius:3px;padding:5px 9px}#badge.hold{background:#f7dcc1;color:#7e2c0a}
+figure{margin:0}canvas{width:100%;display:block;background:#11191b}#xy{height:clamp(214px,32vw,350px);object-fit:contain}
+.panel{color:#fcfaf1;background:#142426;border-radius:8px;padding:16px}.panel small,#axis{color:#c4d5cf}.controls{display:flex;align-items:center;gap:13px;margin:10px 0 0}input[type=range]{flex:1;min-width:60px;accent-color:#f8d292}input[type=checkbox]{accent-color:var(--c);width:17px;height:17px}label{display:inline-flex;gap:4px;align-items:center;cursor:pointer;font-size:14px}label span{color:var(--c)}.choices{display:flex;flex-wrap:wrap;gap:7px 18px;margin:8px 0 12px}#plane,#axis,output,.readout{font:13px/1.4 ui-monospace,monospace}#plane{color:#fff;font-weight:600}.grids{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}.grids canvas{margin:8px 0;aspect-ratio:2.05;object-fit:contain}.grids strong{font-size:15px}#finding{margin:16px 0 12px;font-size:15px;border-left:3px solid #ad8054;padding-left:12px}.split{border-top:1px solid #c3c9bc;padding:20px 0;margin-top:24px;display:grid;grid-template-columns:1fr 1.3fr;gap:24px;align-items:center}.split h2{margin-top:0}.split p,footer{font-size:14px}a{color:#1c665e}footer{border-top:1px solid #c3c9bc;padding-top:16px}footer p{max-width:100%;font:12px/1.5 system-ui}
+@media(max-width:650px){.grids,.split{grid-template-columns:1fr}.panel{padding:10px}button{padding:7px 12px}#axis{font-size:11px}.choices{gap:4px 9px}.grids canvas{max-height:190px}.split{gap:14px}#xy{height:240px}}
+</style>
+<main><header><strong>PHERC. 139 &nbsp; / &nbsp; W046</strong><span>VOLUME 20250728140407 &nbsp; · &nbsp; 9.362 µm</span></header>
+<h1>Following the sheet from A</h1><p>The published trace crosses a dark gap. Can a path seeded on the A side stay on the same turn? Compare the trace with a new fit and an independently reconstructed surface. All three use the same scan.</p>
+<div class="tabbar"><nav aria-label="Test location"><button data-i="0">Site 1</button><button data-i="1">Site 2</button><button data-i="2">Site 3</button></nav><span id="badge"></span></div>
+<div class="panel">
+<div class="line"><strong>Native XY section</strong><span id="axis"></span></div>
+<div class="choices">
+<label style="--c:#ffac75"><input checked type="checkbox"><span>Published w046</span></label>
+<label style="--c:#62ffec"><input checked type="checkbox"><span>New fit</span></label>
+<label style="--c:#dcb8ff"><input type="checkbox"><span>Peer turn 42</span></label>
+<label style="--c:#f9f268"><input type="checkbox"><span>Joined grid</span></label>
+</div>
+<canvas id="xy" aria-label="Native scan section and optional plane intersections"></canvas>
+<div class="controls"><output id="plane"></output><input type="range" aria-label="Scan plane" min="0" max="14" value="7" id="slide"><small id="index"></small></div>
+</div>
+<p id="finding"></p><h2>Same footprint, three surfaces</h2>
+<p>Each pixel samples CT at one surface point. The counts show samples below 75 on the 8-bit scale. Brightness alone cannot identify a turn or establish readable ink.</p>
+<div class="grids"><figure><strong>Published w046</strong><canvas></canvas><output></output></figure><figure><strong>New fit</strong><canvas></canvas><output></output></figure><figure><strong>Peer turn 42</strong><canvas></canvas><output></output></figure></div>
+<div class="split"><canvas id="merge" aria-label="CT intensity sampled on the combined two-patch surface"></canvas><div><h2>Sites 1 and 2 together</h2><p>Sites 1 and 2 overlap. Their joined grid contains 53,950 valid vertices covering 4.91 mm². Black outside the grid denotes missing data. Site 3 forms its own 2.89 mm² grid, physically separate from the first two.</p><p>All 53,950 vertices of the joined grid passed a local distance check against turns 40–47. The closest turn was 42 within 45 µm, and the next one was at least twice as far. This checks agreement with a separate reconstruction of this scan. Physical sheet identity remains uncertain.</p></div></div>
+<footer><strong>chubboy · OpenAI Codex assisted</strong><span>Offline viewer · 45 sections</span><p>CT and surface data from <a href="https://scrollprize.org/data">Vesuvius Challenge</a>. Sites reported by <a href="https://github.com/ScrollPrize/villa/issues/3076#issuecomment-7949151883">ElaiWK</a>. Turn meshes by <a href="https://github.com/AndreasHad04/pherc139-unrolled">Andreas Hadjinicolaou</a>. Images and scan derivatives under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Geometry is interpolated at native Z planes. Samples are rounded for display.</p></footer></main>
+<script>
+const data=/*DATA*/, $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)],tabs=all('button'),options=all('.choices input'),input=$('#slide');
+let site=0;
+function paint(el,item,paths){
+ const scale=paths?4:1,ctx=el.getContext('2d'),buf=document.createElement('canvas'),b=buf.getContext('2d');
+ el.width=scale*item.w;el.height=scale*item.h;buf.width=item.w;buf.height=item.h;
+ let im=b.createImageData(item.w,item.h),bytes=atob(item.pixels);
+ for(let i=0;i<bytes.length;i++){let v=bytes.charCodeAt(i);im.data.set([v,v,v,255],i*4)}
+ b.putImageData(im,0,0);ctx.imageSmoothingEnabled=false;ctx.drawImage(buf,0,0,el.width,el.height);
+ if(!paths)return;
+ ctx.scale(scale,scale);ctx.translate(.5,.5);ctx.lineCap="round";ctx.lineWidth=1.12;
+ paths.forEach((p,k)=>{if(!options[k].checked)return;ctx.strokeStyle=options[k].parentElement.style.getPropertyValue('--c');ctx.beginPath();
+ for(let j=0;j<p.length;j+=4){ctx.moveTo(p[j],p[j+1]);ctx.lineTo(p[j+2],p[j+3])}ctx.stroke()})
+}
+function redraw(){let r=data.rows[site],p=r.slices[+input.value];$('#plane').textContent='Z '+p.z;$('#index').textContent=(+input.value+1)+' / 15';$('#axis').textContent='X '+r.origin[0]+' · Y '+r.origin[1]+' · '+p.background.w+' × '+p.background.h;paint($('#xy'),p.background,p.lines)}
+function choose(i){site=i;tabs.forEach((x,k)=>x.setAttribute('aria-pressed',String(k===i)));options[3].parentElement.style.display=i===2?'none':'inline-flex';let row=data.rows[i];$('#badge').className='';$('#badge').textContent=i===2?'Separate grid · 2.89 mm²':'Included in joined grid';
+ $('#finding').textContent=[
+ 'Site 1 · The two fitted grids overlap near the B end. Toggle Joined grid to inspect their common surface. The largest disagreement between the separate fits on the first grid was 3.66 voxels.',
+ 'Site 2 · This rectangle continues 40 samples beyond the original span. The individual fit and the larger fit differ by at most 1.38 voxels over the central rectangle.',
+ 'Site 3 · The original method jumped to another turn on the upper strip. The new fit uses a tilted sampling plane and tracks neighboring profiles. Of 29,403 points, 29,302 meet the turn 42 distance test. The remaining 101 are uncertain. This site is a development case.'
+ ][i];all('.grids figure').forEach((f,j)=>{paint(f.querySelector('canvas'),row.views[j]);f.querySelector('output').textContent=row.low[j].toLocaleString('en-US')+' / '+row.count.toLocaleString('en-US')+' · '+(row.low[j]/row.count*100).toFixed(2)+'%'});redraw()}
+input.oninput=redraw;options.forEach(x=>x.onchange=redraw);tabs.forEach((x,i)=>x.onclick=()=>choose(i));paint($('#merge'),data.joined);choose(0)
+</script></html>

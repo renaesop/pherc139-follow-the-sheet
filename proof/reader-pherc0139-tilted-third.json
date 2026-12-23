@@ -1,0 +1,28 @@
+{
+  "reader": "https://github.com/ScrollPrize/villa/blob/71b92c0c0fd64c5b4bd573a59c651540c63af160/spiral-fitting/tifxyz.py",
+  "implementation": "load_tifxyz, Patch.ij_to_zyx",
+  "inputs": {
+    "tifxyz.py": "7b43b348baab6f710143a2efefa2ed3b1e26760054859a286cf4cbc4d742ca03",
+    "surface_orientation.py": "fafb3e93869168892fc12a0287c949639e4260cf5e85f90e326fd767f454894f"
+  },
+  "versions": {
+    "torch": "2.16.0",
+    "tifffile": "2026.12.12",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "einops": "0.8.2"
+  },
+  "shape": [
+    121,
+    243,
+    3
+  ],
+  "vertices": 29403,
+  "cells": 29040,
+  "cellCenters": 29040,
+  "xyzReadbackExact": true,
+  "maximumCenterCoordinateError": 0.0003662109375,
+  "outsideRejected": 4,
+  "skippedInvalidQuads": 0,
+  "nativeVC3DTested": false
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "width": 1240,
+  "planes": 45,
+  "overlayRoundTrips": 11,
+  "counts": 9,
+  "noOverflow": true,
+  "failures": []
+ },
+ {
+  "width": 390,
+  "planes": 45,
+  "overlayRoundTrips": 11,
+  "counts": 9,
+  "noOverflow": true,
+  "failures": []
+ },
+ {
+  "width": 320,
+  "planes": 45,
+  "overlayRoundTrips": 11,
+  "counts": 9,
+  "noOverflow": true,
+  "failures": []
+ }
+]

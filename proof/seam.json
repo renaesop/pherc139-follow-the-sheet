@@ -1,0 +1,30 @@
+{
+  "validVertices": 53950,
+  "cells": 53365,
+  "outside": 29575,
+  "orphan": 0,
+  "islands": 1,
+  "areaMM2": 4.914338352987121,
+  "minProjectedArea": 0.9992940083704519,
+  "maxDepthEdge": 1.3759798004784756,
+  "diagonalChange": 0.08839694564274225,
+  "below75": 719,
+  "nodes": 53950,
+  "turns": {
+    "42": 53950
+  },
+  "near": 53950,
+  "twoFound": 53950,
+  "safe": 53950,
+  "safeOther": 0,
+  "caution": 0,
+  "dMedian_um": 16.477,
+  "d95_um": 24.057,
+  "want95_um": 24.057,
+  "sha256": {
+    "meta.json": "dc4325ca5d596b3195049d1e39d68a3df13052c847565e298ee8036ee9a8641d",
+    "x.tif": "252e815e80c675d7ba48bede64512055bca4494ff6b9d0617b406b247caa9bd2",
+    "y.tif": "ae2a39c2edf24b32816e9b95564137bdcbeac025a517ce39e47e7d4d4ff8ea2f",
+    "z.tif": "13f64ed931d4bf44559b9d451e012dc14c9365afb40c64c3b2d32f517c961506"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "tiltSlope": 0.44072864993137445,
+  "tiltDegrees": 23.7844621116667,
+  "missing": 0,
+  "coreMax": 2.0933586797966157,
+  "core95": 0.1777285802108095,
+  "w046": {
+    "points": 29403,
+    "below75": 10808,
+    "below65": 9434,
+    "below85": 12534,
+    "median": 95.36652374267578,
+    "edgesOverTwo": 0,
+    "distances": {
+      "nodes": 29403,
+      "turns": {
+        "42": 4987,
+        "43": 18374,
+        "44": 6042
+      },
+      "near": 4987,
+      "twoFound": 29403,
+      "safe": 2436,
+      "safeOther": 13258,
+      "caution": 13709,
+      "dMedian_um": 34.912,
+      "d95_um": 148.891,
+      "want95_um": 507.074
+    }
+  },
+  "oldOnNewChart": {
+    "points": 29403,
+    "below75": 3925,
+    "below65": 3149,
+    "below85": 4924,
+    "median": 118.05294036865234,
+    "edgesOverTwo": 103,
+    "distances": {
+      "nodes": 29403,
+      "turns": {
+        "42": 24327,
+        "43": 5076
+      },
+      "near": 24327,
+      "twoFound": 29403,
+      "safe": 23459,
+      "safeOther": 4789,
+      "caution": 1155,
+      "dMedian_um": 18.217,
+      "d95_um": 35.916,
+      "want95_um": 107.335
+    }
+  },
+  "candidate": {
+    "points": 29403,
+    "below75": 1942,
+    "below65": 1641,
+    "below85": 2487,
+    "median": 120.2698745727539,
+    "edgesOverTwo": 0,
+    "distances": {
+      "nodes": 29403,
+      "turns": {
+        "42": 29403
+      },
+      "near": 29403,
+      "twoFound": 29403,
+      "safe": 29302,
+      "safeOther": 0,
+      "caution": 101,
+      "dMedian_um": 17.866,
+      "d95_um": 28.322,
+      "want95_um": 28.322
+    }
+  },
+  "reference": {
+    "points": 29403,
+    "below75": 6645,
+    "below65": 5241,
+    "below85": 8352,
+    "median": 113.5641860961914,
+    "edgesOverTwo": 0
+  },
+  "passesPriorGates": true,
+  "geometry": {
+    "trianglesBoth": 116160,
+    "minimumProjectedDoubleArea": 0.9994038649282841,
+    "inverted": 0,
+    "maxEdge": 2.114121585536219,
+    "areaMM2": 2.891070319231213,
+    "roundTripVoxelError": 0.0,
+    "shape": [
+      121,
+      243
+    ]
+  },
+  "outerTrial": {
+    "fitted": true,
+    "exported": false,
+    "comparison": {
+      "nodes": 4984,
+      "turns": {
+        "42": 4984
+      },
+      "near": 4984,
+      "twoFound": 4984,
+      "safe": 4945,
+      "safeOther": 0,
+      "caution": 39,
+      "dMedian_um": 18.452,
+      "d95_um": 31.853,
+      "want95_um": 31.853
+    },
+    "below75": 315,
+    "displacementMax": 3.7391569413382486,
+    "displacement95": 0.19063381112168834,
+    "missingW046": 0,
+    "fullGridEdgesOverTwo": 0
+  }
+}

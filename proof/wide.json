@@ -1,0 +1,170 @@
+[
+  {
+    "location": 1,
+    "rows": 121,
+    "cols": 261,
+    "missing": 0,
+    "export": true,
+    "published": {
+      "points": 31581,
+      "below75": 14843,
+      "below65": 13758,
+      "below85": 16032,
+      "median": 83.22911834716797,
+      "edgesOverTwo": 0,
+      "check": {
+        "nodes": 31581,
+        "turns": {
+          "42": 14280,
+          "43": 17301
+        },
+        "near": 14280,
+        "twoFound": 31581,
+        "safe": 9750,
+        "safeOther": 7568,
+        "caution": 14263,
+        "dMedian_um": 38.385,
+        "d95_um": 124.489,
+        "want95_um": 280.651
+      }
+    },
+    "trace": {
+      "points": 31581,
+      "below75": 377,
+      "below65": 193,
+      "below85": 729,
+      "median": 126.01388549804688,
+      "edgesOverTwo": 0,
+      "check": {
+        "nodes": 31581,
+        "turns": {
+          "42": 31581
+        },
+        "near": 31581,
+        "twoFound": 31581,
+        "safe": 31581,
+        "safeOther": 0,
+        "caution": 0,
+        "dMedian_um": 16.751,
+        "d95_um": 24.466,
+        "want95_um": 24.466
+      }
+    },
+    "reference": {
+      "points": 31581,
+      "below75": 1296,
+      "below65": 853,
+      "below85": 2078,
+      "median": 134.86227416992188,
+      "edgesOverTwo": 0
+    },
+    "shift95": 0.19638044594336965,
+    "shiftMax": 1.6956440473949723,
+    "geometry": {
+      "trianglesBoth": 124800,
+      "minimumProjectedDoubleArea": 0.9992707257544343,
+      "inverted": 0,
+      "maxEdge": 1.3634102659196266,
+      "areaMM2": 2.8180882630091193,
+      "roundTripVoxelError": 0.0,
+      "shape": [
+        121,
+        261
+      ]
+    },
+    "sha256": {
+      "meta.json": "21f2e001f50514cacefd8c25947c9340f17d2a336bb5f47d97361e01ae04c2f9",
+      "x.tif": "273c36ebe3ba39ed9805172541b19fc4fc7aad5aed28d7d1bc591557377a51aa",
+      "y.tif": "0b8999d93202ad7c62e41fe93c8922ed26c52318f7ce229564d3cb1b4e83ec39",
+      "z.tif": "0d6873b8bbb0036e45360f85930c04557048bd2d72fec77f4d27be457fa10d75"
+    }
+  },
+  {
+    "location": 2,
+    "rows": 121,
+    "cols": 250,
+    "missing": 0,
+    "export": true,
+    "published": {
+      "points": 30250,
+      "below75": 16140,
+      "below65": 14982,
+      "below85": 17397,
+      "median": 66.17178344726562,
+      "edgesOverTwo": 0,
+      "check": {
+        "nodes": 30250,
+        "turns": {
+          "42": 10367,
+          "43": 19824,
+          "44": 59
+        },
+        "near": 10367,
+        "twoFound": 30250,
+        "safe": 3375,
+        "safeOther": 6551,
+        "caution": 20324,
+        "dMedian_um": 64.471,
+        "d95_um": 123.127,
+        "want95_um": 295.467
+      }
+    },
+    "trace": {
+      "points": 30250,
+      "below75": 494,
+      "below65": 275,
+      "below85": 997,
+      "median": 126.56021118164062,
+      "edgesOverTwo": 0,
+      "check": {
+        "nodes": 30250,
+        "turns": {
+          "42": 30250
+        },
+        "near": 30250,
+        "twoFound": 30250,
+        "safe": 30250,
+        "safeOther": 0,
+        "caution": 0,
+        "dMedian_um": 16.311,
+        "d95_um": 24.033,
+        "want95_um": 24.033
+      }
+    },
+    "reference": {
+      "points": 30250,
+      "below75": 1898,
+      "below65": 1288,
+      "below85": 2998,
+      "median": 127.14752960205078,
+      "edgesOverTwo": 0
+    },
+    "shift95": 0.08216445927890563,
+    "shiftMax": 1.370462255874607,
+    "geometry": {
+      "trianglesBoth": 119520,
+      "minimumProjectedDoubleArea": 0.999289905525355,
+      "inverted": 0,
+      "maxEdge": 1.5554043827888355,
+      "areaMM2": 2.7166484458068774,
+      "roundTripVoxelError": 0.0,
+      "shape": [
+        121,
+        250
+      ]
+    },
+    "sha256": {
+      "meta.json": "6ca0e074b183073e30fb358ecbf007920d18a0fcf22a5de9fd76cbf67e603c66",
+      "x.tif": "4f1eeddaba356163bd16941f5f57090f6b7ae32f32b58893d7f0ac37c8e538ab",
+      "y.tif": "d9fbff460664e5b54b775156a1c6ba9c83fb7c38dd8ca872121d0dec45d52cac",
+      "z.tif": "62d2a2924f58a5ac0b163acd3f6c4fb54b2a0e84fe818b6ce52fa99d5e65fdb3"
+    }
+  },
+  {
+    "location": 3,
+    "rows": 121,
+    "cols": 243,
+    "missing": 265,
+    "export": false
+  }
+]
